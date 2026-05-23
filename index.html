@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invest App</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#07111f;
+    color:white;
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    padding:20px;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    color:#00ff88;
+}
+
+.card{
+    background:#111c2e;
+    padding:20px;
+    border-radius:20px;
+    margin-bottom:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.balance{
+    text-align:center;
+}
+
+.balance h2{
+    font-size:20px;
+}
+
+.amount{
+    font-size:40px;
+    color:#00ff88;
+    margin:15px 0;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+}
+
+button{
+    padding:15px 20px;
+    border:none;
+    border-radius:12px;
+    font-size:16px;
+    cursor:pointer;
+    color:white;
+    font-weight:bold;
+}
+
+.deposit{
+    background:#00c853;
+}
+
+.withdraw{
+    background:#ff3d00;
+}
+
+.invest{
+    background:#2962ff;
+}
+
+.logout{
+    background:#555;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    margin-top:10px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.form-btn{
+    width:100%;
+    margin-top:15px;
+    background:#00c853;
+}
+
+.history-item{
+    background:#1a2638;
+    padding:15px;
+    border-radius:12px;
+    margin-top:10px;
+}
+
+.hidden{
+    display:none;
+}
+
+.payment{
+    background:#1a2638;
+    padding:15px;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LOGIN -->
+<div id="loginPage">
+
+<div class="header">
+<h1>💰 Invest App</h1>
+<p>Konekte sou kont ou</p>
+</div>
+
+<div class="card">
+
+<input type="text" id="loginUser" placeholder="Non itilizatè">
+
+<input type="password" id="loginPass" placeholder="Modpas">
+
+<button class="form-btn" onclick="login()">
+Konekte
+</button>
+
+<br><br>
+
+<p style="text-align:center;">
+Pa gen kont?
+<a href="#" onclick="showRegister()" style="color:#00ff88;">
+Enskri
+</a>
+</p>
+
+</div>
+
+</div>
+
+<!-- REGISTER -->
+<div id="registerPage" class="hidden">
+
+<div class="header">
+<h1>📝 Enskripsyon</h1>
+</div>
+
+<div class="card">
+
+<input type="text" id="regUser" placeholder="Non itilizatè">
+
+<input type="email" id="regEmail" placeholder="Email">
+
+<input type="password" id="regPass" placeholder="Modpas">
+
+<button class="form-btn" onclick="register()">
+Kreye Kont
+</button>
+
+<br><br>
+
+<p style="text-align:center;">
+Gen kont deja?
+<a href="#"
+
+
